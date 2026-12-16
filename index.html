@@ -47,14 +47,14 @@
   <header>
     <h1>Clarity Privacy Policy</h1>
     <p class="meta">For the Android app <strong>Clarity</strong> (<code>com.thom.clarity</code>)</p>
-    <p class="meta">Last updated 16 December 2026</p>
+    <p class="meta">Last updated 17 December 2026</p>
     <div class="summary">
       You can use Clarity without an account. Checks of the foreground app and supported browser address bars stay on your device. Clarity does not save or transmit browsing history. Google Play handles purchases. Clarity contacts saved sites directly to load their icons. Versions with <a href="#sync">optional Plus sync</a> can share your plan across devices after you sign in and confirm.
     </div>
   </header>
 
   <h2>Who provides Clarity</h2>
-  <p>Clarity is developed and published by Thomas Nicholson. This policy explains how the current Google Play version of Clarity handles information.</p>
+  <p>Clarity is developed and published by Thomas Nicholson. This policy covers the Android app and optional Clarity Plus sync. For desktop browser permissions and local storage, see <a href="https://teejay.dev/clarity-website/browser-extension/privacy/">browser extension privacy</a>.</p>
 
   <h2>What Clarity stores on your device</h2>
   <p>Clarity stores the following information in the app's private storage so its features can work:</p>
@@ -71,7 +71,8 @@
   <p>Android backup is disabled for Clarity. This local information remains until you edit or delete it, clear Clarity's app storage, or uninstall the app. Versions without sync and people who skip sync keep their plans on the device.</p>
 
   <h2 id="sync">Optional Clarity Plus sync</h2>
-  <p>When you request a code, Clarity sends your email address to its sign-in provider, Supabase. The provider verifies your code. Clarity checks the Plus purchase token with Google Play and stores that token encrypted on its server to recheck your subscription. This does not share your payment card details. Your device receives a private sign-in credential. Clarity stores a hash of the credential, an account identifier, your device type and time zone to recognise connected devices and apply schedules.</p>
+  <p>When you choose Continue with Google, Google confirms your account ID and email. Clarity uses the ID to match your devices and the email to show which account you chose. Clarity checks Google’s signed response, discards Google tokens and stores a hash of your account ID. Clarity never gets your Google password or access to your inbox, contacts or files. The service uses Google account data only for sign-in, sync and account deletion. We do not sell it or use it for advertising. Clarity follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>Clarity checks your subscription with Google Play and stores the purchase token encrypted on its server to recheck access. The phone stores your email and a private device credential encrypted using Android Keystore. Clarity stores a hash of the credential, device type and time zone to recognise connected devices and apply schedules. Device credentials expire after 90 days.</p>
   <p>When you confirm sync, Clarity stores your plan and revisions on its sync service hosted by Cloudflare. This includes session names, colours, times, days, Quick block deadlines, saved lists, selected website hosts and the names and package IDs of apps you chose. A connected browser receives the website choices and whether a list includes Android apps. It never receives the app names or IDs. Each device keeps its own target selections. You can copy sites between devices.</p>
   <p>Clarity does not sync browsing history, app activity, a list of installed apps, break deadlines or diagnostic logs. The service can read shared plans to merge changes, resolve conflicts and enforce active schedules. Hosting, sign-in and billing providers may process connection information such as IP addresses. A local backup may remain on your device after a plan import.</p>
 
@@ -106,8 +107,8 @@
   </ul>
 
   <h2 id="delete-account">Delete your Clarity Plus account and shared data</h2>
-  <p>To request deletion, email <a href="mailto:changeengine64@gmail.com?subject=Delete%20my%20Clarity%20Plus%20account">changeengine64@gmail.com</a> from your sign-in address with the subject “Delete my Clarity Plus account”. You can do this without the app. Never include a sign-in code, purchase token or payment details.</p>
-  <p>After confirming ownership, we remove the sign-in identity, shared plan and revisions, device credentials and stored subscription link. Signing out, clearing local data or uninstalling leaves the account plan on the service. Account deletion leaves local copies on your devices. Manage or cancel your subscription separately in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>.</p>
+  <p><a href="https://clarity-plus.tnicholson3701.workers.dev/account">Delete your Clarity account</a> by signing in with the same Google account and confirming deletion. You can do this without the app or a current subscription. If you need help, email <a href="mailto:changeengine64@gmail.com?subject=Delete%20my%20Clarity%20Plus%20account">changeengine64@gmail.com</a>. Never include a password, sign-in code, purchase token or payment details.</p>
+  <p>We keep the shared plan until you delete it. Deletion removes the shared plan and revisions, device credentials and stored subscription link. Cloudflare recovery copies can remain for up to 30 days. Signing out, clearing local data or uninstalling leaves the account plan on the service. Account deletion leaves local copies and your Google account intact. Manage or cancel your subscription separately in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>.</p>
 
   <h2>Children</h2>
   <p>Clarity is a general productivity tool and is not directed to children under 13. It does not knowingly collect personal information from children under 13.</p>
