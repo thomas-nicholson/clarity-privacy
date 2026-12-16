@@ -47,16 +47,16 @@
   <header>
     <h1>Clarity Privacy Policy</h1>
     <p class="meta">For the Android app <strong>Clarity</strong> (<code>com.thom.clarity</code>)</p>
-    <p class="meta">Last updated: 13 December 2026</p>
+    <p class="meta">Last updated 16 December 2026</p>
     <div class="summary">
-      <strong>Summary:</strong> Clarity needs no account. It stores your sessions in private app storage and checks the foreground app and supported browser address bars on your device. It keeps temporary information in memory for blocking. It does not save or transmit your browsing history. Google Play handles purchases. Clarity contacts saved sites directly to load their icons.
+      You can use Clarity without an account. Checks of the foreground app and supported browser address bars stay on your device. Clarity does not save or transmit browsing history. Google Play handles purchases. Clarity contacts saved sites directly to load their icons. Versions with <a href="#sync">optional Plus sync</a> can share your plan across devices after you sign in and confirm.
     </div>
   </header>
 
   <h2>Who provides Clarity</h2>
   <p>Clarity is developed and published by Thomas Nicholson. This policy explains how the current Google Play version of Clarity handles information.</p>
 
-  <h2>What stays on your device</h2>
+  <h2>What Clarity stores on your device</h2>
   <p>Clarity stores the following information in the app's private storage so its features can work:</p>
   <ul>
     <li>setup progress and, if provided, your focus goal and estimated daily time;</li>
@@ -65,9 +65,15 @@
     <li>successfully retrieved website icons in Clarity's temporary private cache;</li>
     <li>your penalty choice, Temporary Unblock time and notification preference;</li>
     <li>a bounded private diagnostic log of blocking-service lifecycle, recovery attempts, error types and app-owned stack locations, plus Android process-exit reason metadata when available; and</li>
-    <li>local Google Play purchase-recovery records, including product identifiers, the price and currency shown, request timing, purchase status and purchase tokens.</li>
+    <li>your initial weekly session allowance, the last time Google Play confirmed Plus access and the renewal setting. Internal test versions can also save a local admin verifier and preview preferences. The Android app does not save the entered code or the Plus purchase token.</li>
+    <li>local Google Play Temporary Unblock purchase-recovery records, including product identifiers, the price and currency shown, request timing, purchase status and purchase tokens.</li>
   </ul>
-  <p>Android backup is disabled for Clarity. This local information remains until you edit or delete it, clear Clarity's app storage, or uninstall the app. Clarity has no user account and does not send this information to a developer-operated server.</p>
+  <p>Android backup is disabled for Clarity. This local information remains until you edit or delete it, clear Clarity's app storage, or uninstall the app. Versions without sync and people who skip sync keep their plans on the device.</p>
+
+  <h2 id="sync">Optional Clarity Plus sync</h2>
+  <p>When you request a code, Clarity sends your email address to its sign-in provider, Supabase. The provider verifies your code. Clarity checks the Plus purchase token with Google Play and stores that token encrypted on its server to recheck your subscription. This does not share your payment card details. Your device receives a private sign-in credential. Clarity stores a hash of the credential, an account identifier, your device type and time zone to recognise connected devices and apply schedules.</p>
+  <p>When you confirm sync, Clarity stores your plan and revisions on its sync service hosted by Cloudflare. This includes session names, colours, times, days, Quick block deadlines, saved lists, selected website hosts and the names and package IDs of apps you chose. A connected browser receives the website choices and whether a list includes Android apps. It never receives the app names or IDs. Each device keeps its own target selections. You can copy sites between devices.</p>
+  <p>Clarity does not sync browsing history, app activity, a list of installed apps, break deadlines or diagnostic logs. The service can read shared plans to merge changes, resolve conflicts and enforce active schedules. Hosting, sign-in and billing providers may process connection information such as IP addresses. A local backup may remain on your device after a plan import.</p>
 
   <h2>Accessibility access</h2>
   <p>When enabled, Clarity reads the foreground app’s package name to check for an active block. During website blocks it also checks the address bar in supported browsers. Clarity compares that observation on this device with the apps and website hosts in your active sessions. Clarity keeps temporary checking and blocking information in memory. It does not keep a history of those checks.</p>
@@ -75,6 +81,7 @@
 
   <h2>Google Play and purchases</h2>
   <p>Clarity connects to Google Play to load the exact local prices for optional Temporary Unblock penalties, launch purchases, recover interrupted purchases and consume completed one-time products. Payment details are entered directly into Google Play and are not available to Clarity or the developer.</p>
+  <p>Where available, Clarity checks subscription ownership and trial eligibility with Google Play. If you choose Plus, Play manages the subscription, payment, renewal and cancellation. Clarity acknowledges confirmed purchases and checks for restored access. Plus and one-time Unblock purchases are separate. Clearing app storage or uninstalling Clarity does not cancel a subscription. Use <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> to manage it.</p>
   <p>Clarity receives purchase results from Google Play and keeps the minimum local recovery information described above to prevent duplicate fulfilment and safely resume interrupted purchases. Purchase processing is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and applicable Google Play terms.</p>
 
   <h2>Network use and external links</h2>
@@ -88,18 +95,22 @@
   <p><strong>Nothing is sent automatically.</strong> When you choose <em>Report an issue</em>, Clarity opens your email app with an editable draft. You decide whether to send it and can remove any content first. The draft may include the Clarity version, Android version, device manufacturer and model, installer, current service health and the local diagnostics described above. Copy diagnostics puts those details on the clipboard only when you choose it. Information you choose to email is handled by your email provider and is used only to respond to your request.</p>
 
   <h2>Data collection and sharing</h2>
-  <p>The app does not send your sessions, block lists or browsing history to the developer. It has no advertising or analytics SDK. When Clarity requests a website icon, the website receives a network request that includes your IP address. Google Play handles distribution and purchases. You choose whether to send support email and what to include.</p>
+  <p>Clarity receives your chosen plan only when you opt into sync. It has no advertising or analytics SDK. When Clarity requests a website icon, the website receives a network request that includes your IP address. Google Play handles distribution and purchases. You choose whether to send support email and what to include.</p>
 
   <h2>Your choices</h2>
   <ul>
     <li>Disable active-session notifications in Clarity Settings or Android settings.</li>
     <li>Remove individual sessions and targets in Clarity.</li>
     <li>Revoke Accessibility access in Android settings.</li>
-    <li>Erase all Clarity data by clearing its app storage or uninstalling it.</li>
+    <li>Erase local Clarity data by clearing app storage or uninstalling the app.</li>
   </ul>
 
+  <h2 id="delete-account">Delete your Clarity Plus account and shared data</h2>
+  <p>To request deletion, email <a href="mailto:changeengine64@gmail.com?subject=Delete%20my%20Clarity%20Plus%20account">changeengine64@gmail.com</a> from your sign-in address with the subject “Delete my Clarity Plus account”. You can do this without the app. Never include a sign-in code, purchase token or payment details.</p>
+  <p>After confirming ownership, we remove the sign-in identity, shared plan and revisions, device credentials and stored subscription link. Signing out, clearing local data or uninstalling leaves the account plan on the service. Account deletion leaves local copies on your devices. Manage or cancel your subscription separately in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>.</p>
+
   <h2>Children</h2>
-  <p>Clarity is a general productivity tool and is not directed to children under 13. It does not knowingly collect personal information from children or other users.</p>
+  <p>Clarity is a general productivity tool and is not directed to children under 13. It does not knowingly collect personal information from children under 13.</p>
 
   <h2>Changes to this policy</h2>
   <p>If Clarity's data practices change, this page and the in-app policy will be updated before the changed version is released.</p>
